@@ -1,2 +1,2 @@
-[Home](https://github.com/dugite-git/CMoD/wiki/Home)
+### [Home](https://github.com/dugite-git/CMoD/wiki/Home)
 # 基本情報
